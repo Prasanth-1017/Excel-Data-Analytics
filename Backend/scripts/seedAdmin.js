@@ -5,7 +5,7 @@ require("dotenv").config();
 
 const seedRootAdmin = async () => {
     try {
-        await mongoose.connect(process.env.LOCAL_URL);
+        await mongoose.connect(process.env.MONGODB_URI);
 
         const existingRoot = await Admin.findOne({ root: true });
 
