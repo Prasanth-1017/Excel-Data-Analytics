@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const Client = axios.create({
-    baseURL: process.env.APP_API_URL,
+    baseURL: process.env.BASE_URL,
     withCredentials: true,
 });
 
