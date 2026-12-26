@@ -26,6 +26,7 @@ app.use(helmet());
 mongoose
     .connect(process.env.MONGODB_URI)
     .then(() => console.log("MongoDB Connected"))
+    .then(() => seedAdmin())
     .catch((err) => console.error("MongoDB Connection Error:", err));
 
 const authRoutes = require("./routes/auth");
@@ -39,8 +40,6 @@ app.use("/api/admin", adminRoutes);
 app.use("/api/user", userRoutes);
 app.use("/api/upload", uploadRoutes);
 app.use("/api/visualizations", visualizationRoutes);
-
-seedAdmin();
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
