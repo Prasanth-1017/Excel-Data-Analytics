@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const Client = axios.create({
-    baseURL: https://excel-data-analytics-ns2s.onrender.com/api,
+    baseURL: "https://excel-data-analytics-ns2s.onrender.com/api",
     withCredentials: true,
 });
 
